@@ -1,0 +1,636 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:akn4un="http://un.org/akn4un">
+  <!--This is an unofficial copy for informational purposes only and prepared from the official electronic file-->
+  <statement name="resolution">
+    <meta>
+      <identification source="#DGACM">
+        <FRBRWork>
+          <FRBRthis value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/!main/"></FRBRthis>
+          <FRBRuri value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/"></FRBRuri>
+          <FRBRdate date="2026-06-30" name="adoption"></FRBRdate>
+          <FRBRauthor href="ga" as="author"></FRBRauthor>
+          <FRBRcountry value="un"></FRBRcountry>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/zho@!main/"></FRBRthis>
+          <FRBRuri value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/zho@/"></FRBRuri>
+          <FRBRdate date="2026-07-01" name="publication"></FRBRdate>
+          <FRBRauthor href="ga" as="issuer"></FRBRauthor>
+          <FRBRlanguage language="zho"></FRBRlanguage>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/zho@/!main.xml"></FRBRthis>
+          <FRBRuri value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/zho@.xml"></FRBRuri>
+          <FRBRdate date="2026-09-10" name="markup"></FRBRdate>
+          <FRBRauthor href="DGACM" as="editor"></FRBRauthor>
+        </FRBRManifestation>
+      </identification>
+      <classification source="DHLAUTH">
+        <keyword value="UN Mission in South Sudan" showAs="UN Mission in South Sudan" dictionary="DHLAUTH"></keyword>
+        <keyword value="PEACEKEEPING OPERATIONS" href="http://metadata.un.org/thesaurus/1004779" showAs="PEACEKEEPING OPERATIONS" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="SOUTH SUDAN" href="http://metadata.un.org/thesaurus/1006070" showAs="SOUTH SUDAN" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="PROGRAMME BUDGETING" href="http://metadata.un.org/thesaurus/1005166" showAs="PROGRAMME BUDGETING" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="FINANCIAL RESOURCES" href="http://metadata.un.org/thesaurus/1002339" showAs="FINANCIAL RESOURCES" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="STAFFING" href="http://metadata.un.org/thesaurus/1006161" showAs="STAFFING" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword refersTo="agenda" value="157" showAs="Financing of the United Nations Mission in South Sudan" shortForm="UN MISSION IN SOUTH SUDAN--FINANCING" dictionary="A/80/251"></keyword>
+      </classification>
+      <workflow source="#un">
+        <step date="2026-06-30" outcome="draftResolution" as="A/C.5/80/L.41" by="submitted by the Chair of the Committee following informal consultations" />
+        <step date="0001-01-01" outcome="draftResolutionAdditionalSponsors" by="" />
+        <step date="2026-06-30" outcome="recommendedForAdoption" as="A/80/568/Add.2" by="" refersTo="15" />
+        <step date="2026-06-30" outcome="adopted" as="A/80/PV.94" by="" />
+      </workflow>
+      <analysis source="#un">
+        <parliamentary>
+          <voting outcome="adoptedWithoutVote">
+            <quorum value=""></quorum>
+          </voting>
+        </parliamentary>
+      </analysis>
+      <references source="#DGACM">
+        <TLCOrganization eId="source" href="/akn/ontology/organization/un/DGACM" showAs="DGACM"></TLCOrganization>
+        <TLCConcept eId="dateOfIssuance" href="/akn/ontology/concept/un/dateOfIssuance" showAs="Date of issuance"></TLCConcept>
+        <TLCConcept eId="dateOfAdoption" href="/akn/ontology/concept/un/dateOfAdoption" showAs="Date of adoption"></TLCConcept>
+        <TLCConcept eId="symbol" href="/akn/ontology/reference/un/symbol" showAs="Symbol"></TLCConcept>
+        <TLCRole eId="publisher" href="/akn/ontology/role/un/publisher" showAs="Publisher"></TLCRole>
+        <TLCRole eId="issuingBody" href="/akn/role/concept/un/issuingBody" showAs="Issuing body"></TLCRole>
+        <TLCRole eId="author" href="/akn/ontology/role/un/author" showAs="Author"></TLCRole>
+        <TLCRole eId="editor" href="/akn/ontology/role/un/editor" showAs="Editor"></TLCRole>
+        <TLCRole eId="distribution" href="/akn/ontology/concept/un/generalDistribution" showAs="General distribution"></TLCRole>
+        <TLCOrganization eId="ga" href="/akn/ontology/organization/un/generalAssembly" showAs="General Assembly"></TLCOrganization>
+        <TLCTerm eId="resolutionTitle" href="/akn/ontology/reference/un/resolutionTitle" showAs="Resolution title"></TLCTerm>
+        <TLCTerm eId="fifthCommittee" href="#fifthCommittee" showAs="第五委员会"></TLCTerm>
+        <TLCTerm eId="memberState" href="/akn/ontology/organization/un/memberState" showAs="Member State"></TLCTerm>
+        <TLCTerm eId="inFavour" href="/akn/ontology/concept/un/voting/inFavour" showAs="In favour"></TLCTerm>
+        <TLCTerm eId="against" href="/akn/ontology/concept/un/voting/against" showAs="Against"></TLCTerm>
+        <TLCTerm eId="abstaining" href="/akn/ontology/concept/un/voting/abstaining" showAs="Abstaining"></TLCTerm>
+      </references>
+      <presentation source="#un">
+        <akn4un:footerFirstPage>
+          <akn4un:footerFirstPageLeft>
+            <akn4un:internalCode>
+              <docketNumber refersTo="#publicationJobNumber">26-09711 (C)</docketNumber>
+              <img alt="bar code" class="barCode" src=""></img>
+            </akn4un:internalCode>
+          </akn4un:footerFirstPageLeft>
+          <akn4un:footerFirstPageRight>
+            <img alt="Please recycle" class="image" src="./recylcleLogo.jpg"></img>
+            <img alt="embedded QR code" class="qrCode" src=""></img>
+          </akn4un:footerFirstPageRight>
+        </akn4un:footerFirstPage>
+      </presentation>
+    </meta>
+    <coverPage eId="coverPage_1">
+      <p>
+        <span refersTo="#publisher" class="upperLeft">
+          <docAuthority refersTo="#publisher">联合国</docAuthority>
+        </span>
+      </p>
+      <p class="upperRight">
+        <docNumber refersTo="#symbol">A/RES/80/283</docNumber>
+      </p>
+      <p class="upperLeft">
+        <img src="logo-un.jpg"></img>
+        <docAuthority refersTo="#issuingBody" class="rightBig">大会</docAuthority>
+      </p>
+      <p>
+        <docStatus refersTo="#generalDistribution" class="rightSmall">Distr.: General</docStatus>
+      </p>
+      <p>
+        <docDate date="2026-07-01" class="rightSmall" refersTo="#dateOfIssuance">1 July 2026</docDate>
+      </p>
+      <p>
+        <session refersTo="#generalAssembly" value="80" eId="coverPage_1__session_1">第八十届会议</session>
+      </p>
+      <p>
+        <inline title="157" name="agenda item">议程项目157</inline>
+      </p>
+      <p>
+        <inline name="agenda item name">联合国南苏丹特派团经费的筹措</inline>
+      </p>
+      <p>
+        <docTitle>2026年6月30日大会决议</docTitle>
+      </p>
+      <p xml:space="preserve">
+        <docProponent refersTo="#fifthCommittee">[根据第五委员会的报告 (<inline name="originating document">A/80/568/Add.2，第15段</inline>)]</docProponent>
+      </p>
+    </coverPage>
+    <preface>
+      <p>
+        <docNumber>80/283.</docNumber>
+        <docTitle refersTo="#resolutionTitle">联合国南苏丹特派团经费的筹措</docTitle>
+      </p>
+    </preface>
+    <preamble>
+      <formula name="enactingFormula" eId="formula_1">
+        <p xml:space="preserve">
+          <span class="bold">大会</span>，</p>
+      </formula>
+      <container name="审议了" eId="container_2">
+        <p xml:space="preserve">	<span class="bold">审议了</span>秘书长关于联合国南苏丹特派团经费筹措的报告<authorialNote marker="1" placement="bottom" eId="authorialNote_1"><p xml:space="preserve">		<a href="https://docs.un.org/zh/A/80/621">A/80/621</a>。</p></authorialNote> 以及行政和预算问题咨询委员会的相关报告，<authorialNote marker="2" placement="bottom" eId="authorialNote_2"><p xml:space="preserve">		<a href="https://docs.un.org/zh/A/80/604/Add.13">A/80/604/Add.13</a>。</p></authorialNote> </p>
+      </container>
+      <container name="回顾" eId="container_3">
+        <p xml:space="preserve">	<span class="bold">回顾</span>安全理事会2011年7月8日第<a href="https://docs.un.org/zh/S/RES/1996(2011)">1996 (2011)</a>号决议，其中安理会决定于2011年7月9日起设立联合国南苏丹特派团，并回顾安理会其后延长该特派团任务期限的各项决议，最近的是2026年4月30日第<a href="https://docs.un.org/zh/S/RES/2820(2026)">2820 (2026)</a>号决议，其中安理会将该特派团任务期限延长至2027年4月30日，</p>
+      </container>
+      <container name="又回顾" eId="container_4">
+        <p xml:space="preserve">	<span class="bold">又回顾</span>大会关于该特派团经费筹措的2011年12月24日第<a href="https://docs.un.org/zh/A/RES/66/243">66/243</a> A号决议及其后各项有关决议，最近的是2025年6月30日第<a href="https://docs.un.org/zh/A/RES/79/309">79/309</a>号决议，</p>
+      </container>
+      <container name="重申" eId="container_5">
+        <p xml:space="preserve">	<span class="bold">重申</span>大会1963年6月27日第<a href="https://docs.un.org/zh/A/RES/1874(S-IV)">1874 (S-IV)</a>号、1973年12月11日第<a href="https://docs.un.org/zh/A/RES/3101(XXVIII)">3101 (XXVIII)</a>号和2000年12月23日第<a href="https://docs.un.org/zh/A/RES/55/235">55/235</a>号决议阐述的联合国维持和平行动经费筹措一般原则，</p>
+      </container>
+      <container name="意识到" eId="container_6">
+        <p xml:space="preserve">	<span class="bold">意识到</span>必须为该特派团提供必要的财政资源，使其能够履行安全理事会相关决议规定的职责，</p>
+      </container>
+    </preamble>
+    <mainBody>
+      <paragraph eId="para_7" class="MercuryDocument">
+        <num>1.</num>
+        <content eId="para_7__content">
+          <p xml:space="preserve">	<span class="bold">请</span>秘书长责成该特派团团长完全依照大会2005年6月22日第<a href="https://docs.un.org/zh/A/RES/59/296">59/296</a>号、2006年6月30日第<a href="https://docs.un.org/zh/A/RES/60/266">60/266</a>号、2007年6月29日第<a href="https://docs.un.org/zh/A/RES/61/276">61/276</a>号、2010年6月24日第<a href="https://docs.un.org/zh/A/RES/64/269">64/269</a>号、2011年6月30日第<a href="https://docs.un.org/zh/A/RES/65/289">65/289</a>号、2012年6月21日第<a href="https://docs.un.org/zh/A/RES/66/264">66/264</a>号、2015年6月25日第<a href="https://docs.un.org/zh/A/RES/69/307">69/307</a>号、2016年6月17日第<a href="https://docs.un.org/zh/A/RES/70/286">70/286</a>号和2022年6月29日第<a href="https://docs.un.org/zh/A/RES/76/274">76/274</a>号决议以及其他相关决议的规定编制今后的拟议预算；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_8" class="MercuryDocument">
+        <num>2.</num>
+        <content eId="para_8__content">
+          <p xml:space="preserve">	<span class="bold">表示注意到</span>联合国南苏丹特派团截至2026年4月30日的摊款缴纳情况，包括未缴摊款6.108亿美元，约占摊款总额的3.7%，关切地注意到只有110个会员国已足额缴纳摊款，促请所有其他会员国，尤其是拖欠国，确保缴纳未缴摊款；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_10" class="MercuryDocument">
+        <num>3.</num>
+        <content eId="para_10__content">
+          <p xml:space="preserve">	<span class="bold">表示赞赏</span>已足额缴纳摊款的会员国，并敦促所有其他会员国尽力确保足额缴纳为该特派团分摊的款项；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_13" class="MercuryDocument">
+        <num>4.</num>
+        <content eId="para_13__content">
+          <p xml:space="preserve">	<span class="bold">表示关切</span>维持和平活动的财政状况，特别是向部队派遣国偿还费用的情况，这些国家因会员国逾期未缴摊款而承受额外负担；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_17" class="MercuryDocument">
+        <num>5.</num>
+        <content eId="para_17__content">
+          <p xml:space="preserve">	<span class="bold">强调</span>对今后和现有的所有维持和平特派团，在财政和行政安排方面应予平等对待、一视同仁；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_22" class="MercuryDocument">
+        <num>6.</num>
+        <content eId="para_22__content">
+          <p xml:space="preserve">	<span class="bold">又强调</span>应向所有维持和平特派团提供适足的资源，使其能够有成效、有效率地执行各自的任务；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_28" class="MercuryDocument">
+        <num>7.</num>
+        <content eId="para_28__content">
+          <p xml:space="preserve">	<span class="bold">请</span>秘书长确保拟议维持和平预算以相关立法授权为依据；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_35" class="MercuryDocument">
+        <num>8.</num>
+        <content eId="para_35__content">
+          <p xml:space="preserve">	<span class="bold">认可</span>行政和预算问题咨询委员会报告所载结论和建议，但以符合本决议的规定为前提，并请秘书长确保予以充分落实；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_43" class="MercuryDocument">
+        <num>9.</num>
+        <content eId="para_43__content">
+          <p xml:space="preserve">	<span class="bold">决定</span>裁撤本决议附件所列第二组(文职人员)中的91个员额和职位；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_52" class="MercuryDocument">
+        <num>10.</num>
+        <content eId="para_52__content">
+          <p xml:space="preserve">	<span class="bold">鼓励</span>该特派团充分遵照工作人员条例和细则，继续协助本国工作人员转入特派团以外的未来专业职业；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_62" class="MercuryDocument">
+        <num>11.</num>
+        <content eId="para_62__content">
+          <p xml:space="preserve">	<span class="bold">请</span>秘书长确保充分执行大会第<a href="https://docs.un.org/zh/A/RES/59/296">59/296</a>、<a href="https://docs.un.org/zh/A/RES/60/266">60/266</a>、<a href="https://docs.un.org/zh/A/RES/61/276">61/276</a>、<a href="https://docs.un.org/zh/A/RES/64/269">64/269</a>、<a href="https://docs.un.org/zh/A/RES/65/289">65/289</a>、<a href="https://docs.un.org/zh/A/RES/66/264">66/264</a>、<a href="https://docs.un.org/zh/A/RES/69/307">69/307</a>、<a href="https://docs.un.org/zh/A/RES/70/286">70/286</a>和<a href="https://docs.un.org/zh/A/RES/76/274">76/274</a>号决议的相关规定；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_73" class="MercuryDocument">
+        <num>12.</num>
+        <content eId="para_73__content">
+          <p xml:space="preserve">	<span class="bold">又请</span>秘书长采取一切必要行动，确保以最有效率、最节省的方式管理该特派团；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_74" class="MercuryDocument">
+        <content eId="para_74__content">
+          <p xml:space="preserve">2024年7月1日至2025年6月30日期间预算绩效</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_75" class="MercuryDocument">
+        <num>13.</num>
+        <content eId="para_75__content">
+          <p xml:space="preserve">	<span class="bold">表示注意到</span>该特派团2024年7月1日至2025年6月30日期间预算绩效；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_76" class="MercuryDocument">
+        <content eId="para_76__content">
+          <p xml:space="preserve">2026年7月1日至2027年6月30日期间预算估计数</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_77" class="MercuryDocument">
+        <num>14.</num>
+        <content eId="para_77__content">
+          <p xml:space="preserve">	<span class="bold">决定</span>批款1 078 026 300美元给联合国南苏丹特派团特别账户，充作特派团2026年7月1日至2027年6月30日期间的经费，其中包括给特派团的维持费976 818 600美元、给维持和平行动支助账户的78 832 300美元、给联合国意大利布林迪西后勤基地的11 708 100美元和给乌干达恩德培区域服务中心的10 667 300美元；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_78" class="MercuryDocument">
+        <content eId="para_78__content">
+          <p xml:space="preserve">2026年7月1日至2027年6月30日期间批款的筹措</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_79" class="MercuryDocument">
+        <num>15.</num>
+        <content eId="para_79__content">
+          <p xml:space="preserve">	<span class="bold">决定</span>考虑到大会2024年12月24日第<a href="https://docs.un.org/zh/A/RES/79/249">79/249</a>号决议规定的2026年和2027年分摊比额表，由会员国按照大会2024年12月24日第<a href="https://docs.un.org/zh/A/RES/79/250">79/250</a>号决议更新的缴款等级分摊898 355 300美元，充作2026年7月1日至2027年4月30日期间的经费；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_80" class="MercuryDocument">
+        <num>16.</num>
+        <content eId="para_80__content">
+          <p xml:space="preserve">	<span class="bold">又决定</span>根据大会1955年12月15日第<a href="https://docs.un.org/zh/A/RES/973(X)">973 (X)</a>号决议的规定，从上文第15段规定的会员国摊款中减除会员国在衡平征税基金30 245 700美元中各自应分的数额，基金内这笔款项包括核定给特派团的工作人员薪金税收入估计数22 549 300美元，核定给支助账户的工作人员薪金税收入估计数中按比例应分的数额5 598 600美元、核定给联合国后勤基地的工作人员薪金税收入估计数中按比例应分的数额1 018 300美元和核定给区域服务中心的工作人员薪金税收入估计数中按比例应分的数额1 079 500美元；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_82" class="MercuryDocument">
+        <num>17.</num>
+        <content eId="para_82__content">
+          <p xml:space="preserve">	<span class="bold">还决定</span>考虑到大会第<a href="https://docs.un.org/zh/A/RES/79/249">79/249</a>号决议规定的2027年分摊比额表，由会员国按照第<a href="https://docs.un.org/zh/A/RES/79/250">79/250</a>号决议更新的缴款等级分摊179 671 000美元，即每月89 835 500美元，充作2027年5月1日至6月30日期间的经费，但以安全理事会决定延长该特派团的任务期限为前提；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_85" class="MercuryDocument">
+        <num>18.</num>
+        <content eId="para_85__content">
+          <p xml:space="preserve">	<span class="bold">决定</span>根据第<a href="https://docs.un.org/zh/A/RES/973(X)">973 (X)</a>号决议的规定，从上文第17段规定的会员国摊款中减除会员国在衡平征税基金6 049 100美元中各自应分的数额，基金内这笔款项包括核定给该特派团的工作人员薪金税收入估计数4 509 800美元，核定给支助账户的工作人员薪金税收入估计数中按比例应分的数额1 119 700美元、核定给联合国后勤基地的工作人员薪金税收入估计数中按比例应分的数额203 700美元和核定给区域服务中心的工作人员薪金税收入估计数中按比例应分的数额215 900美元；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_89" class="MercuryDocument">
+        <num>19.</num>
+        <content eId="para_89__content">
+          <p xml:space="preserve">	<span class="bold">又决定</span>对于已履行对该特派团财政义务的会员国，应考虑到大会第<a href="https://docs.un.org/zh/A/RES/79/249">79/249</a>号决议规定的2025年分摊比额表，并按照大会第<a href="https://docs.un.org/zh/A/RES/79/250">79/250</a>号决议更新的缴款等级，从上文第15和17段规定的摊款中减除2025年6月30日终了财政期间有现金支持的未支配余额7 400 800美元中各自应分的数额，这一余额是32 562 600美元的收款短缺与39 963 400美元未支配余额总额之间的差额，其中包含特派团未支配余额以及维持和平行动支助账户、联合国后勤基地和区域服务中心在未支配余额中按比例应分的数额，还包含其他收入共计14 714 900美元，其中包括2025年6月30日终了财政期间与特派团的维持有关的其他收入以及维持和平行动支助账户、联合国后勤基地和区域服务中心在其他收入中按比例应分的数额；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_94" class="MercuryDocument">
+        <num>20.</num>
+        <content eId="para_94__content">
+          <p xml:space="preserve">	<span class="bold">还决定</span>考虑到第<a href="https://docs.un.org/zh/A/RES/79/249">79/249</a>号决议规定的2025年分摊比额表，由会员国按照第<a href="https://docs.un.org/zh/A/RES/79/250">79/250</a>号决议更新的缴款等级分摊应缴款32 562 600美元，这一数额是未缴款产生的未支配余额；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_100" class="MercuryDocument">
+        <num>21.</num>
+        <content eId="para_100__content">
+          <p xml:space="preserve">	<span class="bold">决定</span>，对于尚未履行对该特派团财政义务的会员国，应按照上文第19段规定的办法，从其所欠款项中减除2025年6月30日终了财政期间有现金支持的7 400 800美元未支配余额以及共计14 714 900美元的其他收入中各自应分的数额，其他收入涉及2025年6月30日终了财政期间该特派团的维持以及维持和平行动支助账户、联合国后勤基地和区域服务中心在其他收入中按比例应分的数额；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_107" class="MercuryDocument">
+        <num>22.</num>
+        <content eId="para_107__content">
+          <p xml:space="preserve">	<span class="bold">又决定</span>将2025年6月30日终了财政期间工作人员薪金税收入估计数增加额92 500美元应计入上文第19和21段所述的7 400 800美元贷项；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_115" class="MercuryDocument">
+        <num>23.</num>
+        <content eId="para_115__content">
+          <p xml:space="preserve">	<span class="bold">还决定</span>2025年6月30日终了期间工作人员薪金税收入估计数908 800美元中各自按比例应分数额的增加额，其中包括维持和平行动支助账户、联合国后勤基地和区域服务中心工作人员薪金税收入估计数增加额中按比例应分的数额，应计入上文第19、21和22段提及的总共7 400 800美元贷项；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_124" class="MercuryDocument">
+        <num>24.</num>
+        <content eId="para_124__content">
+          <p xml:space="preserve">	<span class="bold">鼓励</span>秘书长铭记安全理事会2003年8月26日第<a href="https://docs.un.org/zh/S/RES/1502(2003)">1502(2003)</a>号决议第5和6段，继续采取进一步措施，确保在联合国主持下参与该特派团的所有人员的安全和安保；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_134" class="MercuryDocument">
+        <num>25.</num>
+        <content eId="para_134__content">
+          <p xml:space="preserve">	<span class="bold">邀请</span>各方向特派团自愿捐助现金以及秘书长可接受的服务和用品，这些捐助将按照大会规定的程序和做法适当管理；</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_145" class="MercuryDocument">
+        <num>26.</num>
+        <content eId="para_145__content">
+          <p xml:space="preserve">	<span class="bold">决定</span>将题为“联合国南苏丹特派团经费的筹措”的项目列入大会第八十一届会议临时议程。</p>
+        </content>
+      </paragraph>
+    </mainBody>
+    <conclusions eId="conclusions">
+      <p>
+        <event refersTo="#adoption">
+          <location title="第94次" refersTo="#adoptionMeeting">第94次全体会议</location>
+          <eol />
+          <docDate date="2026-06-30" refersTo="#adoptionDate">2026年6月30日</docDate>
+        </event>
+      </p>
+    </conclusions>
+    <attachments>
+      <attachment>
+        <doc name="annex">
+          <meta>
+            <identification source="#DGACM">
+              <FRBRWork>
+                <FRBRthis value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/!main/annex"></FRBRthis>
+                <FRBRuri value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/"></FRBRuri>
+                <FRBRdate date="2026-06-30" name="adoption"></FRBRdate>
+                <FRBRauthor href="ga" as="author"></FRBRauthor>
+                <FRBRcountry value="un"></FRBRcountry>
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/zho@!main/annex"></FRBRthis>
+                <FRBRuri value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/zho@/"></FRBRuri>
+                <FRBRdate date="2026-07-01" name="publication"></FRBRdate>
+                <FRBRauthor href="ga" as="issuer"></FRBRauthor>
+                <FRBRlanguage language="zho"></FRBRlanguage>
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/zho@/!main/annex.xml"></FRBRthis>
+                <FRBRuri value="/akn/un/statement/deliberation/unga/2026-06-30/80-283/zho@.xml"></FRBRuri>
+                <FRBRdate date="2026-09-10" name="markup"></FRBRdate>
+                <FRBRauthor href="DGACM" as="editor"></FRBRauthor>
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <mainBody>
+            <paragraph eId="para_147" class="MercuryDocument">
+              <content eId="para_147__content">
+                <p xml:space="preserve">附件</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_148" class="MercuryDocument">
+              <content eId="para_148__content">
+                <p xml:space="preserve">裁撤</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_149" class="MercuryDocument">
+              <content eId="para_149__content">
+                <p xml:space="preserve">办公室主任办公室(1个员额)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_150" class="MercuryDocument">
+              <content eId="para_150__content">
+                <p xml:space="preserve">1个行政干事员额(P-3)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_151" class="MercuryDocument">
+              <content eId="para_151__content">
+                <p xml:space="preserve">传播和新闻司(6个员额)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_152" class="MercuryDocument">
+              <num>(a)</num>
+              <content eId="para_152__content">
+                <p xml:space="preserve">	1个新闻干事员额(P-4)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_153" class="MercuryDocument">
+              <num>(b)</num>
+              <content eId="para_153__content">
+                <p xml:space="preserve">	1个电视/视频制作员员额(P-3)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_154" class="MercuryDocument">
+              <num>(c)</num>
+              <content eId="para_154__content">
+                <p xml:space="preserve">	3个新闻助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_155" class="MercuryDocument">
+              <num>(d)</num>
+              <content eId="para_155__content">
+                <p xml:space="preserve">	1个司机员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_156" class="MercuryDocument">
+              <content eId="para_156__content">
+                <p xml:space="preserve">选举事务司(53个职位)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_157" class="MercuryDocument">
+              <num>(a)</num>
+              <content eId="para_157__content">
+                <p xml:space="preserve">	1个选举事务特等干事一般临时人员职位(D-1)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_158" class="MercuryDocument">
+              <num>(b)</num>
+              <content eId="para_158__content">
+                <p xml:space="preserve">	2个高级选举事务干事一般临时人员职位(P-5)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_159" class="MercuryDocument">
+              <num>(c)</num>
+              <content eId="para_159__content">
+                <p xml:space="preserve">	24个选举干事一般临时人员职位(P-4)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_160" class="MercuryDocument">
+              <num>(d)</num>
+              <content eId="para_160__content">
+                <p xml:space="preserve">	7个选举干事一般临时人员职位(P-3)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_161" class="MercuryDocument">
+              <num>(e)</num>
+              <content eId="para_161__content">
+                <p xml:space="preserve">	1个方案管理干事一般临时人员职位(P-3)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_162" class="MercuryDocument">
+              <content eId="para_162__content">
+                <p xml:space="preserve">(f)	1个行政助理一般临时人员职位(外勤事务人员)。</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_163" class="MercuryDocument">
+              <num>(g)</num>
+              <content eId="para_163__content">
+                <p xml:space="preserve">	1个选举干事一般临时人员职位(本国专业干事)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_164" class="MercuryDocument">
+              <num>(h)</num>
+              <content eId="para_164__content">
+                <p xml:space="preserve">	8个方案管理助理一般临时人员职位(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_165" class="MercuryDocument">
+              <num>(i)</num>
+              <content eId="para_165__content">
+                <p xml:space="preserve">	8个国际联合国志愿人员职位</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_166" class="MercuryDocument">
+              <content eId="para_166__content">
+                <p xml:space="preserve">工程科(6个员额)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_167" class="MercuryDocument">
+              <num>(a)</num>
+              <content eId="para_167__content">
+                <p xml:space="preserve">	4个团队助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_168" class="MercuryDocument">
+              <num>(b)</num>
+              <content eId="para_168__content">
+                <p xml:space="preserve">	1个工程助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_169" class="MercuryDocument">
+              <num>(c)</num>
+              <content eId="para_169__content">
+                <p xml:space="preserve">	1个重型机器操作员员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_170" class="MercuryDocument">
+              <content eId="para_170__content">
+                <p xml:space="preserve">外勤技术科(2个员额)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_171" class="MercuryDocument">
+              <num>(a)</num>
+              <content eId="para_171__content">
+                <p xml:space="preserve">	1个信息系统助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_172" class="MercuryDocument">
+              <num>(b)</num>
+              <content eId="para_172__content">
+                <p xml:space="preserve">	1个电信助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_173" class="MercuryDocument">
+              <content eId="para_173__content">
+                <p xml:space="preserve">外地办事处负责人科(6个员额)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_174" class="MercuryDocument">
+              <num>(a)</num>
+              <content eId="para_174__content">
+                <p xml:space="preserve">	2个联络助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_175" class="MercuryDocument">
+              <num>(b)</num>
+              <content eId="para_175__content">
+                <p xml:space="preserve">	1个外地语文助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_176" class="MercuryDocument">
+              <num>(c)</num>
+              <content eId="para_176__content">
+                <p xml:space="preserve">	1个团队助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_177" class="MercuryDocument">
+              <num>(d)</num>
+              <content eId="para_177__content">
+                <p xml:space="preserve">	2个行政助理员额(外勤事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_178" class="MercuryDocument">
+              <content eId="para_178__content">
+                <p xml:space="preserve">人权司(2个员额)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_179" class="MercuryDocument">
+              <num>(a)</num>
+              <content eId="para_179__content">
+                <p xml:space="preserve">	1个人权干事员额(P-4)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_180" class="MercuryDocument">
+              <num>(b)</num>
+              <content eId="para_180__content">
+                <p xml:space="preserve">	1个人权助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_181" class="MercuryDocument">
+              <content eId="para_181__content">
+                <p xml:space="preserve">警务专员办公室(1个员额)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_182" class="MercuryDocument">
+              <content eId="para_182__content">
+                <p xml:space="preserve">1个联合国警察(改革顾问)员额(P-4)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_183" class="MercuryDocument">
+              <content eId="para_183__content">
+                <p xml:space="preserve">法治和安全机构科(9个员额和职位)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_184" class="MercuryDocument">
+              <num>(a)</num>
+              <content eId="para_184__content">
+                <p xml:space="preserve">	1个高级司法事务干事员额(P-5)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_185" class="MercuryDocument">
+              <num>(b)</num>
+              <content eId="para_185__content">
+                <p xml:space="preserve">	1个安全部门改革干事员额(P-4)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_186" class="MercuryDocument">
+              <num>(c)</num>
+              <content eId="para_186__content">
+                <p xml:space="preserve">	1个司法事务干事员额(P-4)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_187" class="MercuryDocument">
+              <num>(d)</num>
+              <content eId="para_187__content">
+                <p xml:space="preserve">	1个法治干事员额(P-4)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_188" class="MercuryDocument">
+              <num>(e)</num>
+              <content eId="para_188__content">
+                <p xml:space="preserve">	1个法治干事员额(P-3)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_189" class="MercuryDocument">
+              <num>(f)</num>
+              <content eId="para_189__content">
+                <p xml:space="preserve">	1个行政助理员额(外勤事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_190" class="MercuryDocument">
+              <num>(g)</num>
+              <content eId="para_190__content">
+                <p xml:space="preserve">	3个国际联合国志愿人员职位</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_191" class="MercuryDocument">
+              <content eId="para_191__content">
+                <p xml:space="preserve">州行政干事业务科(1个员额)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_192" class="MercuryDocument">
+              <content eId="para_192__content">
+                <p xml:space="preserve">1个团队助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_193" class="MercuryDocument">
+              <content eId="para_193__content">
+                <p xml:space="preserve">仓库和商品管理科(4个员额)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_194" class="MercuryDocument">
+              <num>(a)</num>
+              <content eId="para_194__content">
+                <p xml:space="preserve">	1个燃料干事员额(P-3)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="para_195" class="MercuryDocument">
+              <num>(b)</num>
+              <content eId="para_195__content">
+                <p xml:space="preserve">	3个供应助理员额(本国一般事务人员)</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </statement>
+</akomaNtoso>
