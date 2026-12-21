@@ -1,0 +1,294 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:akn4un="http://un.org/akn4un">
+  <!--This is an unofficial copy for informational purposes only and prepared from the official electronic file-->
+  <statement name="resolution">
+    <meta>
+      <identification source="#DGACM">
+        <FRBRWork>
+          <FRBRthis value="/akn/un/statement/deliberation/unga/2026-06-30/80-285/!main/"></FRBRthis>
+          <FRBRuri value="/akn/un/statement/deliberation/unga/2026-06-30/80-285/"></FRBRuri>
+          <FRBRdate date="2026-06-30" name="adoption"></FRBRdate>
+          <FRBRauthor href="ga" as="author"></FRBRauthor>
+          <FRBRcountry value="un"></FRBRcountry>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/un/statement/deliberation/unga/2026-06-30/80-285/fra@!main/"></FRBRthis>
+          <FRBRuri value="/akn/un/statement/deliberation/unga/2026-06-30/80-285/fra@/"></FRBRuri>
+          <FRBRdate date="2026-07-01" name="publication"></FRBRdate>
+          <FRBRauthor href="ga" as="issuer"></FRBRauthor>
+          <FRBRlanguage language="fra"></FRBRlanguage>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/un/statement/deliberation/unga/2026-06-30/80-285/fra@/!main.xml"></FRBRthis>
+          <FRBRuri value="/akn/un/statement/deliberation/unga/2026-06-30/80-285/fra@.xml"></FRBRuri>
+          <FRBRdate date="2026-09-10" name="markup"></FRBRdate>
+          <FRBRauthor href="DGACM" as="editor"></FRBRauthor>
+        </FRBRManifestation>
+      </identification>
+      <classification source="DHLAUTH">
+        <keyword value="UN. Support Office in Somalia" showAs="UN. Support Office in Somalia" dictionary="DHLAUTH"></keyword>
+        <keyword value="PEACEKEEPING OPERATIONS" href="http://metadata.un.org/thesaurus/1004779" showAs="PEACEKEEPING OPERATIONS" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="SOMALIA" href="http://metadata.un.org/thesaurus/1006048" showAs="SOMALIA" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="PROGRAMME BUDGETING" href="http://metadata.un.org/thesaurus/1005166" showAs="PROGRAMME BUDGETING" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="FINANCIAL RESOURCES" href="http://metadata.un.org/thesaurus/1002339" showAs="FINANCIAL RESOURCES" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword refersTo="agenda" value="159" showAs="Financing of the activities arising from Security Council resolution 1863 (2009)" shortForm="UN. SUPPORT OFFICE IN SOMALIA--FINANCING" dictionary="A/80/251"></keyword>
+      </classification>
+      <workflow source="#un">
+        <step date="2026-06-30" outcome="draftResolution" as="A/C.5/80/L.43" by="submitted by the Chair of the Committee following informal consultations" />
+        <step date="0001-01-01" outcome="draftResolutionAdditionalSponsors" by="" />
+        <step date="2026-06-30" outcome="recommendedForAdoption" as="A/80/568/Add.2" by="" refersTo="15" />
+        <step date="2026-06-30" outcome="adopted" as="A/80/PV.94" by="" />
+      </workflow>
+      <analysis source="#un">
+        <parliamentary>
+          <voting outcome="adoptedWithoutVote">
+            <quorum value=""></quorum>
+          </voting>
+        </parliamentary>
+      </analysis>
+      <references source="#DGACM">
+        <TLCOrganization eId="source" href="/akn/ontology/organization/un/DGACM" showAs="DGACM"></TLCOrganization>
+        <TLCConcept eId="dateOfIssuance" href="/akn/ontology/concept/un/dateOfIssuance" showAs="Date of issuance"></TLCConcept>
+        <TLCConcept eId="dateOfAdoption" href="/akn/ontology/concept/un/dateOfAdoption" showAs="Date of adoption"></TLCConcept>
+        <TLCConcept eId="symbol" href="/akn/ontology/reference/un/symbol" showAs="Symbol"></TLCConcept>
+        <TLCRole eId="publisher" href="/akn/ontology/role/un/publisher" showAs="Publisher"></TLCRole>
+        <TLCRole eId="issuingBody" href="/akn/role/concept/un/issuingBody" showAs="Issuing body"></TLCRole>
+        <TLCRole eId="author" href="/akn/ontology/role/un/author" showAs="Author"></TLCRole>
+        <TLCRole eId="editor" href="/akn/ontology/role/un/editor" showAs="Editor"></TLCRole>
+        <TLCRole eId="distribution" href="/akn/ontology/concept/un/generalDistribution" showAs="General distribution"></TLCRole>
+        <TLCOrganization eId="ga" href="/akn/ontology/organization/un/generalAssembly" showAs="General Assembly"></TLCOrganization>
+        <TLCTerm eId="resolutionTitle" href="/akn/ontology/reference/un/resolutionTitle" showAs="Resolution title"></TLCTerm>
+        <TLCTerm eId="fifthCommittee" href="#fifthCommittee" showAs="Cinquième Commission"></TLCTerm>
+        <TLCTerm eId="memberState" href="/akn/ontology/organization/un/memberState" showAs="Member State"></TLCTerm>
+        <TLCTerm eId="inFavour" href="/akn/ontology/concept/un/voting/inFavour" showAs="In favour"></TLCTerm>
+        <TLCTerm eId="against" href="/akn/ontology/concept/un/voting/against" showAs="Against"></TLCTerm>
+        <TLCTerm eId="abstaining" href="/akn/ontology/concept/un/voting/abstaining" showAs="Abstaining"></TLCTerm>
+      </references>
+      <presentation source="#un">
+        <akn4un:footerFirstPage>
+          <akn4un:footerFirstPageLeft>
+            <akn4un:internalCode>
+              <docketNumber refersTo="#publicationJobNumber">26-09713 (F)</docketNumber>
+              <img alt="bar code" class="barCode" src=""></img>
+            </akn4un:internalCode>
+          </akn4un:footerFirstPageLeft>
+          <akn4un:footerFirstPageRight>
+            <img alt="Please recycle" class="image" src="./recylcleLogo.jpg"></img>
+            <img alt="embedded QR code" class="qrCode" src=""></img>
+          </akn4un:footerFirstPageRight>
+        </akn4un:footerFirstPage>
+      </presentation>
+    </meta>
+    <coverPage eId="coverPage_1">
+      <p>
+        <span refersTo="#publisher" class="upperLeft">
+          <docAuthority refersTo="#publisher">Nations Unies</docAuthority>
+        </span>
+      </p>
+      <p class="upperRight">
+        <docNumber refersTo="#symbol">A/RES/80/285</docNumber>
+      </p>
+      <p class="upperLeft">
+        <img src="logo-un.jpg"></img>
+        <docAuthority refersTo="#issuingBody" class="rightBig">Assemblée générale</docAuthority>
+      </p>
+      <p>
+        <docStatus refersTo="#generalDistribution" class="rightSmall">Distr. générale</docStatus>
+      </p>
+      <p>
+        <docDate date="2026-07-01" class="rightSmall" refersTo="#dateOfIssuance">1er juillet 2026</docDate>
+      </p>
+      <p>
+        <session refersTo="#generalAssembly" value="80" eId="coverPage_1__session_1">Quatre-vingtième session</session>
+      </p>
+      <p>
+        <inline title="159" name="agenda item">Point 159 de l’ordre du jour</inline>
+      </p>
+      <p>
+        <inline name="agenda item name">Financement des activités découlant de la résolution 1863 (2009) du Conseil de sécurité</inline>
+      </p>
+      <p>
+        <docTitle>Résolution adoptée par l’Assemblée générale le 30 juin 2026</docTitle>
+      </p>
+      <p xml:space="preserve">
+        <docProponent refersTo="#fifthCommittee">[sur la base du rapport de la Cinquième Commission (<inline name="originating document">A/80/568/Add.2, par. 15</inline>)]</docProponent>
+      </p>
+    </coverPage>
+    <preface>
+      <p>
+        <docNumber>80/285.</docNumber>
+        <docTitle refersTo="#resolutionTitle">
+          <span class="bold">	Financement des activités découlant de la résolution </span>1863 (2009)<span class="bold"> du Conseil de sécurité</span></docTitle>
+      </p>
+    </preface>
+    <preamble>
+      <formula name="enactingFormula" eId="formula_1">
+        <p xml:space="preserve">
+          <span class="italic">L’Assemblée générale</span>,</p>
+      </formula>
+      <container name="Ayant examiné" eId="container_2">
+        <p xml:space="preserve">	<span class="italic">Ayant examiné</span> le rapport du Secrétaire général sur le financement du Bureau d’appui des Nations Unies en Somalie<authorialNote marker="1" placement="bottom" eId="authorialNote_1"><p xml:space="preserve">		<a href="https://docs.un.org/fr/A/80/628">A/80/628</a>.</p></authorialNote> et le rapport correspondant du Comité consultatif pour les questions administratives et budgétaires<authorialNote marker="2" placement="bottom" eId="authorialNote_2"><p xml:space="preserve">		<a href="https://docs.un.org/fr/A/80/604/Add.7">A/80/604/Add.7</a>.</p></authorialNote>, </p>
+      </container>
+      <container name="Rappelant" eId="container_3">
+        <p xml:space="preserve">	<span class="italic">Rappelant</span> la résolution <a href="https://docs.un.org/fr/S/RES/1863(2009)">1863 (2009)</a> du 16 janvier 2009, dans laquelle le Conseil de sécurité a exprimé son intention d’établir une opération de maintien de la paix des Nations Unies en Somalie pour prendre la suite de la Mission de l’Union africaine en Somalie, sous réserve d’une nouvelle décision prise par lui avant le 1<sup>er</sup> juin 2009, et prié le Secrétaire général, pour permettre l’intégration des forces de la Mission dans une opération de maintien de la paix des Nations Unies, d’offrir à la Mission un dispositif d’appui logistique des Nations Unies, notamment sous forme de matériel et de services, </p>
+      </container>
+      <container name="Rappelant également" eId="container_4">
+        <p xml:space="preserve">	<span class="italic">Rappelant également</span> les résolutions ultérieures du Conseil de sécurité relatives au maintien du dispositif d’appui logistique de la Mission, dont la plus récente est la résolution <a href="https://docs.un.org/fr/S/RES/2809(2025)">2809 (2025)</a> du 23 décembre 2025 portant maintien du dispositif d’appui logistique jusqu’au 31 décembre 2026, </p>
+      </container>
+      <container name="Rappelant en outre" eId="container_5">
+        <p xml:space="preserve">	<span class="italic">Rappelant en outre</span> sa résolution <a href="https://docs.un.org/fr/A/RES/63/275">63/275</a> A du 7 avril 2009 et ses résolutions ultérieures relatives au financement des activités découlant de la résolution <a href="https://docs.un.org/fr/S/RES/1863(2009)">1863 (2009)</a> du Conseil de sécurité, dont la plus récente est la résolution <a href="https://docs.un.org/fr/A/RES/79/312">79/312</a> du 30 juin 2025, </p>
+      </container>
+      <container name="Réaffirmant" eId="container_6">
+        <p xml:space="preserve">	<span class="italic">Réaffirmant</span> les principes généraux sur lesquels repose le financement des opérations de maintien de la paix des Nations Unies, qu’elle a énoncés dans ses résolutions <a href="https://docs.un.org/fr/A/RES/1874(S-IV)">1874 (S-IV)</a> du 27 juin 1963, <a href="https://docs.un.org/fr/A/RES/3101(XXVIII)">3101 (XXVIII)</a> du 11 décembre 1973 et <a href="https://docs.un.org/fr/A/RES/55/235">55/235</a> du 23 décembre 2000,</p>
+      </container>
+      <container name="Notant avec gratitude" eId="container_7">
+        <p xml:space="preserve">	<span class="italic">Notant avec gratitude</span> que des contributions volontaires ont été fournies au fonds d’affectation spéciale des Nations Unies à l’appui de la Mission de l’Union africaine en Somalie,</p>
+      </container>
+    </preamble>
+    <mainBody>
+      <paragraph eId="para_8" class="MercuryDocument">
+        <num>1.</num>
+        <content eId="para_8__content">
+          <p xml:space="preserve">	<span class="italic">Prend note</span> de l’état au 30 avril 2026 des contributions au financement du Bureau d’appui des Nations Unies en Somalie, notamment du montant des contributions non acquittées, qui s’élevait à 408,6 millions de dollars des États-Unis, soit environ 4,7 pour cent du montant total des contributions mises en recouvrement, constate avec préoccupation que 102 États Membres seulement ont versé l’intégralité de leurs contributions statutaires et prie instamment tous les autres, en particulier ceux qui ont accumulé des arriérés, de verser les sommes dont ils demeurent redevables ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_9" class="MercuryDocument">
+        <num>2.</num>
+        <content eId="para_9__content">
+          <p xml:space="preserve">	<span class="italic">Souscrit</span>, sous réserve des dispositions de la présente résolution, aux conclusions et recommandations que le Comité consultatif pour les questions administratives et budgétaires a formulées dans son rapport et prie la ou le Secrétaire général de veiller à ce qu’il y soit pleinement donné suite ; </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_11" class="MercuryDocument">
+        <num>3.</num>
+        <content eId="para_11__content">
+          <p xml:space="preserve">	<span class="italic">Prend note</span> des mesures d’urgence touchant le Bureau d’appui des Nations Unies en Somalie en raison des problèmes de liquidités et prie la ou le Secrétaire général de communiquer des informations au sujet de l’incidence de ces mesures sur l’exécution du mandat du Bureau d’appui et sur les opérations de la Mission d’appui et de stabilisation de l’Union africaine en Somalie ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_14" class="MercuryDocument">
+        <num>4.</num>
+        <content eId="para_14__content">
+          <p xml:space="preserve">	<span class="italic">Rappelle</span> que le Comité des commissaires aux comptes a constaté d’importantes pertes économiques découlant du fait qu’un fournisseur de carburant n’avait pas exécuté son contrat, prend note avec inquiétude des retards importants dans la procédure de recouvrement des créances et prie la ou le Secrétaire général de remédier à ce problème dans les meilleurs délais et de faire le point sur la question dans son prochain rapport ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_18" class="MercuryDocument">
+        <num>5.</num>
+        <content eId="para_18__content">
+          <p xml:space="preserve">	<span class="italic">Se félicite</span> du rôle que joue le Bureau d’appui des Nations Unies en Somalie en fournissant un soutien logistique à la Mission d’appui et de stabilisation de l’Union africaine en Somalie afin de lui permettre d’exécuter son mandat ; </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_23" class="MercuryDocument">
+        <num>6.</num>
+        <content eId="para_23__content">
+          <p xml:space="preserve">	<span class="italic">Prie</span> la ou le Secrétaire général de veiller à ce que les dispositions pertinentes de ses résolutions <a href="https://docs.un.org/fr/A/RES/59/296">59/296</a> du 22 juin 2005, <a href="https://docs.un.org/fr/A/RES/60/266">60/266</a> du 30 juin 2006, <a href="https://docs.un.org/fr/A/RES/61/276">61/276</a> du 29 juin 2007, <a href="https://docs.un.org/fr/A/RES/64/269">64/269</a> du 24 juin 2010, <a href="https://docs.un.org/fr/A/RES/65/289">65/289</a> du 30 juin 2011, <a href="https://docs.un.org/fr/A/RES/66/264">66/264</a> du 21 juin 2012, <a href="https://docs.un.org/fr/A/RES/69/307">69/307</a> du 25 juin 2015, <a href="https://docs.un.org/fr/A/RES/70/286">70/286</a> du 17 juin 2016 et <a href="https://docs.un.org/fr/A/RES/76/274">76/274</a> du 29 juin 2022 ainsi que des autres résolutions pertinentes soient appliquées intégralement ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_24" class="MercuryDocument">
+        <content eId="para_24__content">
+          <p xml:space="preserve">
+            <span class="bold">Exécution du budget de l’exercice allant du 1</span>
+            <sup>er</sup>
+            <span class="bold"> juillet 2024 au 30 juin 2025</span>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_25" class="MercuryDocument">
+        <num>7.</num>
+        <content eId="para_25__content">
+          <p xml:space="preserve">	<span class="italic">Prend note</span> de l’exécution du budget du Bureau d’appui pour l’exercice allant du 1<sup>er</sup> juillet 2024 au 30 juin 2025 ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_26" class="MercuryDocument">
+        <content eId="para_26__content">
+          <p xml:space="preserve">
+            <span class="bold">Prévisions budgétaires pour l’exercice allant du 1</span>
+            <sup>er</sup>
+            <span class="bold"> juillet 2026 au 30 juin 2027</span>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_27" class="MercuryDocument">
+        <num>8.</num>
+        <content eId="para_27__content">
+          <p xml:space="preserve">	<span class="italic">Décide</span> d’ouvrir pour inscription au compte spécial du Bureau d’appui des Nations Unies en Somalie, au titre de l’exercice allant du 1<sup>er</sup> juillet 2026 au 30 juin 2027, des crédits de 531 443 700 dollars, dont 481 550 400 dollars destinés à financer le fonctionnement du Bureau d’appui, 38 862 600 dollars destinés au compte d’appui aux opérations de maintien de la paix, 5 771 900 dollars destinés à la Base de soutien logistique des Nations Unies à Brindisi (Italie) et 5 258 800 dollars destinés au Centre de services régional d’Entebbe (Ouganda) ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_28" class="MercuryDocument">
+        <content eId="para_28__content">
+          <p xml:space="preserve">
+            <span class="bold">Modalités de financement des crédits ouverts pour l’exercice allant du 1</span>
+            <sup>er</sup>
+            <span class="bold"> juillet 2026 au 30 juin 2027</span>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_29" class="MercuryDocument">
+        <num>9.</num>
+        <content eId="para_29__content">
+          <p xml:space="preserve">	<span class="italic">Décide</span> de répartir entre les États Membres, au titre de la période du 1<sup>er</sup> juillet au 31 décembre 2026, un montant de 265 721 900 dollars, conformément aux catégories qu’elle a actualisées dans sa résolution <a href="https://docs.un.org/fr/A/RES/79/250">79/250</a> du 24 décembre 2024 et selon le barème des quotes-parts pour 2026 indiqué dans sa résolution <a href="https://docs.un.org/fr/A/RES/79/249">79/249</a>, également du 24 décembre 2024 ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_30" class="MercuryDocument">
+        <num>10.</num>
+        <content eId="para_30__content">
+          <p xml:space="preserve">	<span class="italic">Décide</span> que, conformément aux dispositions de sa résolution <a href="https://docs.un.org/fr/A/RES/973(X)">973 (X)</a> du 15 décembre 1955, il sera déduit des sommes réparties en application du paragraphe 9 ci‑dessus la part de chaque État Membre dans le montant de 7 403 400 dollars qui sera inscrit au Fonds de péréquation des impôts et qui comprend le montant estimatif des recettes provenant des contributions du personnel approuvé pour le Bureau d’appui, soit 5 126 900 dollars, la part de celui‑ci dans le montant estimatif des recettes provenant des contributions du personnel approuvé pour le compte d’appui, soit 1 656 000 dollars, sa part du montant estimatif des recettes provenant des contributions du personnel approuvé pour la Base de soutien logistique des Nations Unies, soit 301 200 dollars, et sa part du montant estimatif des recettes provenant des contributions du personnel approuvé pour le Centre de services régional, soit 319 300 dollars ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_32" class="MercuryDocument">
+        <num>11.</num>
+        <content eId="para_32__content">
+          <p xml:space="preserve">	<span class="italic">Décide</span>, sous réserve que le Conseil de sécurité décide de maintenir le dispositif d’appui logistique, de répartir entre les États Membres, au titre de la période du 1<sup>er</sup> janvier au 30 juin 2027, un montant de 265 721 800 dollars, à raison de 44 286 975 dollars par mois, conformément aux catégories qu’elle a actualisées dans sa résolution <a href="https://docs.un.org/fr/A/RES/79/250">79/250</a> et selon le barème des quotes-parts pour 2027 indiqué dans sa résolution <a href="https://docs.un.org/fr/A/RES/79/249">79/249</a> ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_35" class="MercuryDocument">
+        <num>12.</num>
+        <content eId="para_35__content">
+          <p xml:space="preserve">	<span class="italic">Décide</span> que, conformément aux dispositions de sa résolution <a href="https://docs.un.org/fr/A/RES/973(X)">973 (X)</a>, il sera déduit des sommes réparties en application du paragraphe 11 ci‑dessus la part de chaque État Membre dans le montant de 7 403 400 dollars qui sera inscrit au Fonds de péréquation des impôts et qui comprend le montant estimatif des recettes provenant des contributions du personnel approuvé pour le Bureau d’appui, soit 5 126 900 dollars, la part de celui‑ci dans le montant estimatif des recettes provenant des contributions du personnel approuvé pour le compte d’appui, soit 1 656 000 dollars, sa part du montant estimatif des recettes provenant des contributions du personnel approuvé pour la Base de soutien logistique des Nations Unies, soit 301 200 dollars, et sa part du montant estimatif des recettes provenant des contributions du personnel approuvé pour le Centre de services régional, soit 319 300 dollars ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_39" class="MercuryDocument">
+        <num>13.</num>
+        <content eId="para_39__content">
+          <p xml:space="preserve">	<span class="italic">Décide également</span> que, dans le cas des États Membres qui se sont acquittés de leurs obligations financières au titre du Bureau d’appui, il sera déduit des sommes réparties en application des paragraphes 9 et 11 ci‑dessus la part de chacun dans le montant de 14 060 100 dollars qui représente le solde inutilisé de l’exercice clos le 30 juin 2025 pour lequel des liquidités sont disponibles et qui comprend le solde inutilisé du Bureau d’appui et la part de celui‑ci dans le solde inutilisé des budgets du compte d’appui aux opérations de maintien de la paix, de la Base de soutien logistique des Nations Unies et du Centre de services régional, et la part de chacun dans le montant de 4 851 000 dollars qui représente la totalité des produits divers de l’exercice clos le 30 juin 2025 et qui comprend les produits divers liés au fonctionnement du Bureau d’appui et la part de celui‑ci dans les produits divers du compte d’appui aux opérations de maintien de la paix, de la Base de soutien logistique des Nations Unies et du Centre de services régional, conformément aux catégories qu’elle a actualisées dans sa résolution <a href="https://docs.un.org/fr/A/RES/79/250">79/250</a> et selon le barème des quotes-parts pour 2025 indiqué dans sa résolution <a href="https://docs.un.org/fr/A/RES/79/249">79/249</a> ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_44" class="MercuryDocument">
+        <num>14.</num>
+        <content eId="para_44__content">
+          <p xml:space="preserve">	<span class="italic">Décide en outre</span> que, dans le cas des États Membres qui ne se sont pas acquittés de leurs obligations financières au titre du Bureau d’appui, la part de chacun dans le montant de 14 060 100 dollars représentant le solde inutilisé de l’exercice clos le 30 juin 2025 pour lequel des liquidités sont disponibles et la part de chacun dans le montant de 4 851 000 dollars représentant la totalité des produits divers liés au fonctionnement du Bureau d’appui et la part de celui‑ci dans les produits divers du compte d’appui aux opérations de maintien de la paix, de la Base de soutien logistique des Nations Unies et du Centre de services régional pour l’exercice clos le 30 juin 2025 seront déduites des contributions restant à acquitter, selon les modalités énoncées au paragraphe 13 ci‑dessus ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_50" class="MercuryDocument">
+        <num>15.</num>
+        <content eId="para_50__content">
+          <p xml:space="preserve">	<span class="italic">Décide</span> que la somme de 1 378 400 dollars représentant l’écart positif constaté par rapport au montant estimatif des recettes provenant des contributions du personnel afférentes à l’exercice clos le 30 juin 2025 sera ajoutée aux crédits d’un montant de 14 060 100 dollars visés aux paragraphes 13 et 14 ci‑dessus ; </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_57" class="MercuryDocument">
+        <num>16.</num>
+        <content eId="para_57__content">
+          <p xml:space="preserve">	<span class="italic">Décide également</span> que le montant de 367 000 dollars, qui correspond à l’écart positif enregistré pour la part revenant à la Mission dans le montant estimatif des recettes provenant des contributions du personnel au titre du compte d’appui aux opérations de maintien de la paix, de la Base de soutien logistique des Nations Unies et du Centre de services régional pour l’exercice clos le 30 juin 2025, sera ajouté aux crédits d’un montant total de 14 060 100 dollars visés aux paragraphes 13, 14 et 15 ci‑dessus ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_65" class="MercuryDocument">
+        <num>17.</num>
+        <content eId="para_65__content">
+          <p xml:space="preserve">	<span class="italic">Demande</span> que des contributions volontaires soient versées au fonds d’affectation spéciale des Nations Unies à l’appui de la Mission de transition de l’Union africaine en Somalie ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_74" class="MercuryDocument">
+        <num>18.</num>
+        <content eId="para_74__content">
+          <p xml:space="preserve">	<span class="italic">Décide</span> d’inscrire à l’ordre du jour provisoire de sa quatre-vingt-unième session la question intitulée « Financement des activités découlant de la résolution <a href="https://docs.un.org/fr/S/RES/1863(2009)">1863 (2009)</a> du Conseil de sécurité ». </p>
+        </content>
+      </paragraph>
+    </mainBody>
+    <conclusions eId="conclusions">
+      <p>
+        <event refersTo="#adoption">
+          <location title="94e" refersTo="#adoptionMeeting">94e séance plénière</location>
+          <eol />
+          <docDate date="2026-06-30" refersTo="#adoptionDate">30 juin 2026</docDate>
+        </event>
+      </p>
+    </conclusions>
+  </statement>
+</akomaNtoso>
